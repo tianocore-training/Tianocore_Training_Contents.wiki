@@ -82,7 +82,10 @@ The following github repositories contain the Lab Material :
       - Max (- source code for the Minnowboard Max / Turbot V 1.00)
 
 	  
-	  
+- [PlatformBuildLab_UP2_FW](https://github.com/tianocore-training/PlatformBuildLab_UP2_FW)
+  - FW
+    - PlatformBuildLab
+      - MV3 ( - source code for the (Broxton) MinnowBoard V3 and UP Squared Boards - Aka Apollo Lake) 	  
 	  
 ## On-line Self Paced web-based training:
 See full description at : https://github.com/tianocore/tianocore.github.io/wiki/UEFI-EDKII-Learning-Dev 
