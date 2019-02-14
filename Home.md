@@ -28,9 +28,10 @@
   ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 -->
-<img border="0" src="https://github.com/tianocore-training/Tianocore_Training_Contents/blob/master/assets/images/tianocoreTrainingLogo-black.jpg" width="127" height="129"/>
+<img border="0" src="https://github.com/tianocore-training/Tianocore_Training_Contents/blob/master/assets/images/tianocoreTrainingLogo-black.jpg" width="117" height="119"/>
 
-# Tianocore_Training_Contents
+## Tianocore_Training_Contents
+
 Table of Contents and suggested course Schedule using [GitPitch]( https://gitpitch.com/docs/) on-line slideshow viewer.
 
   
