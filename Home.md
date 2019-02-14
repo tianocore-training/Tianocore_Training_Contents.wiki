@@ -37,8 +37,9 @@ Table of Contents and suggested course Schedule using [GitPitch]( https://gitpit
   
 To see the Slides with links to the presentations goto https://gitpitch.com/tianocore-training/Tianocore_Training_Contents/master#/
 
-[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="230" height="109"/>](http://www.tianocore.org)
-Back to Tianocore.org
+[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="143" height="55"/>](http://www.tianocore.org)
+
+Back to [ &larrhk; tianocore.org](https://www.tianocore.org)
 
 
 ---
