@@ -28,7 +28,7 @@
   ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 -->
-<img border="0" src="https://github.com/tianocore-training/Tianocore_Training_Contents/blob/master/assets/images/tianocoreTrainingLogo-black.jpg" width="117" height="119"/>
+<img border="0" src="https://github.com/tianocore-training/Tianocore_Training_Contents/blob/master/assets/images/tianocoreTrainingLogo-black.jpg" width="100" height="100"/>
 
 ## Tianocore_Training_Contents
 
@@ -39,7 +39,7 @@ To see the Slides with links to the presentations goto https://gitpitch.com/tian
 
 
 Back to &nbsp;[ &larrhk; ](https://www.tianocore.org)<br>
-[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="82" height="35"/>](http://www.tianocore.org)
+[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="190" height="70"/>](http://www.tianocore.org)
 
 
 ---
