@@ -39,7 +39,7 @@ To see the Slides with links to the presentations goto https://gitpitch.com/tian
 
 
 Back to &nbsp;&nbsp;&nbsp;&nbsp;
-[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="143" height="50"/>](http://www.tianocore.org)
+[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="82" height="32"/>](http://www.tianocore.org)
 &nbsp;&nbsp;&nbsp;<br> 
 [ &larrhk; tianocore.org](https://www.tianocore.org)
 
