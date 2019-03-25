@@ -41,7 +41,7 @@ To see the Slides with links to the presentations goto https://gitpitch.com/tian
 ---
 
 ## Schedule / outline
-The following is a link to each corresponding presentation.
+The following is a link to each corresponding presentation. Not available with Internet Explorer
 
 |Unit 1 | Unit 2 | Unit 3 | Unit 4 |
 | ----------------- | ------------------ | -------------- | -------------- |
