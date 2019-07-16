@@ -1,5 +1,5 @@
 <!--- @file
-  Readme.md for UEFI / EDK II Training Tianocore Contents
+  Readme.md for UEFI / EDK II Training Tianocore Contents wiki
 
   Copyright (c) 2019, Intel Corporation. All rights reserved.<BR>
 
@@ -94,14 +94,14 @@ The following github repositories contain the Lab Material :
 ## On-line Self Paced web-based training:
 See full description at : https://github.com/tianocore/tianocore.github.io/wiki/UEFI-EDKII-Learning-Dev 
 
-|Download |	Description|
-| ----------------- | ------------------ |
-|[Zip file** ](https://github.com/tianocore-training/Lesson-0/archive/master.zip) | Lesson 0: Defining Specifications' Role in Firmware |
-|[Zip File** ](https://github.com/tianocore-training/Lesson-1/archive/master.zip) | Lesson 1: Course Introduction and Pre-EFI (PEI) and Security (SEC) Phases |
-|[Zip File**](https://github.com/tianocore-training/Lesson-2/archive/master.zip) | Lesson 2: Driver Execution Environment (DXE) |
-|[Zip File**](https://github.com/tianocore-training/Lesson-3/archive/master.zip) | Lesson 3: UEFI Drivers |
-|[Zip File**](https://github.com/tianocore-training/Lesson-4/archive/master.zip) |Lesson 4: Firmware and Data Storage|
-|[Zip File**](https://github.com/tianocore-training/Lesson-5/archive/master.zip) |Lesson 5: Boot Device Selection (BDS) and Human Interface Infrastructure (HII)|
+|Download | Launch Training |	Description|
+| ----------------- | ------------------ |----------------- |
+|[Zip file**](https://github.com/tianocore-training/Lesson-0/archive/master.zip) |[Launch](https://tianocore-training.github.io/Lesson-0/)    |Lesson 0: Defining Specifications' Role in Firmware |
+|[Zip File**](https://github.com/tianocore-training/Lesson-1/archive/master.zip) |[Launch](https://tianocore-training.github.io/Lesson-1/)    |Lesson 1: Course Introduction and Pre-EFI (PEI) and Security (SEC) Phases |
+|[Zip File**](https://github.com/tianocore-training/Lesson-2/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-2/)    |Lesson 2: Driver Execution Environment (DXE) |
+|[Zip File**](https://github.com/tianocore-training/Lesson-3/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-3/)    |Lesson 3: UEFI Drivers |
+|[Zip File**](https://github.com/tianocore-training/Lesson-4/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-4/)    |Lesson 4: Firmware and Data Storage|
+|[Zip File**](https://github.com/tianocore-training/Lesson-5/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-5/)    |Lesson 5: Boot Device Selection (BDS) and Human Interface Infrastructure (HII)|
 
 
 ## For questions 
