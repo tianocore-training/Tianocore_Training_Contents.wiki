@@ -48,13 +48,11 @@ The following is a link to each corresponding presentation. Not available with I
 | [Overview UEFI/ FSP Boot Flow ](https://gitpitch.com/tianocore-training/UEFI_Boot_Flow_Pres/master#)  | [UEFI Aware OS -UEFI Secure boot](https://gitpitch.com/tianocore-training/UEFI_Aware_OS_Pres/master#)| [EDK II OpenBoard Platform Design ](https://gitpitch.com/tianocore-training/EDK_II_OpenBoard_Platform/master#/)| [UEFI / EDK II Network ](https://gitpitch.com/tianocore-training/UEFI_EDK_II_Network_Pres/master#) |
 | [EDK II Build Environment & Process](https://gitpitch.com/tianocore-training/EDK_II_Build_Process_Pres/master#) | [EDK II Libraries and Modules and Drivers ](https://gitpitch.com/tianocore-training/EDK_II_Modules_Libs_Drivers_Pres/master#) | [EDK II OpenBoard Platform Porting](https://gitpitch.com/tianocore-training/EDK_II_OpenBoard_Porting/master#/) | [UEFI / EDK II Security ](https://gitpitch.com/tianocore-training/UEFI_Platform_Security_Pres/master#)|
 | [EDK II Build Spec Files](https://gitpitch.com/tianocore-training/EDK_II_Build_Spec_Files_Pres/master#) | [EDK II Platforms configuration Database (PCD/master#)](https://gitpitch.com/tianocore-training/Platform_Config_DB_PCD_Pres/master#)| EDK II Debugging Lab [Linux](https://gitpitch.com/tianocore-training/EDK_II_Debugging_Pres_Lab/master#) or [Windows ](https://gitpitch.com/tianocore-training/EDK_II_Debugging_Pres_Win_Lab/master#) | [UEFI / EDK II Capsule Update ](https://gitpitch.com/tianocore-training/Capsule_Update_Pres/master#)|
-| [Open Source UEFI Platforms](https://gitpitch.com/tianocore-training/OpenSource_Platforms_Pres/master#) | Writing UEFI Applications Lab [Linux](https://gitpitch.com/tianocore-training/Writing_UEFI_App_Lab/master#) or [Windows ](https://gitpitch.com/tianocore-training/Writing_UEFI_App_Win_Lab/master#) | [Source Level Debugging w/ UDK Debugger](https://gitpitch.com/tianocore-training/EDK_II_UDK_Debugger_Pres/master#)| &nbsp; | [UEFI / EDK II - HII Lab ](https://gitpitch.com/tianocore-training/UEFI_HII_Overview_Pres_Lab/master#)|
-| EDK II Platform Build Lab [Linux](https://gitpitch.com/tianocore-training/Platform_Build_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/Platform_Build_Win_Lab/master#) | [UEFI Driver Model  ](https://gitpitch.com/tianocore-training/UEFI_Driver_Pres/master#) | &nbsp; |
-| Platform Build Lab Apollo Lake UP2 [Linux](https://gitpitch.com/tianocore-training/Platform_Build_Lab_UP2_Linux/master#) or [Windows](https://gitpitch.com/tianocore-training/Platform_Build_Lab_UP2_WIN/master#) | UEFI Driver Wizard Lab [Linux](https://gitpitch.com/tianocore-training/UEFI_Driver_Wizard_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/UEFI_Driver_Wizard_Win_Lab/master#) | Outdated: [Porting EDK II Apollo Lake]( https://gitpitch.com/tianocore-training/EDK_II_Porting_Board_pres/master#/) &nbsp; |&nbsp; |
-| [UEFI Shell Application](https://gitpitch.com/tianocore-training/UEFI_Shell_App_Pres/master#) | UEFI Driver Porting Lab  [Linux](https://gitpitch.com/tianocore-training/UEFI_Driver_Porting_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/UEFI_Driver_Porting_Win_Lab/master#) | &nbsp; |&nbsp; |
-| UEFI Shell Lab [Linux](https://gitpitch.com/tianocore-training/UEFI_Shell_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/UEFI_Shell_Win_Lab/master#) | &nbsp;  | &nbsp; |&nbsp; |
-|  &nbsp;  | &nbsp;  | &nbsp; |&nbsp; |
-
+| [Open Source UEFI Platforms](https://gitpitch.com/tianocore-training/OpenSource_Platforms_Pres/master#) | Writing UEFI Applications Lab [Linux](https://gitpitch.com/tianocore-training/Writing_UEFI_App_Lab/master#) or [Windows ](https://gitpitch.com/tianocore-training/Writing_UEFI_App_Win_Lab/master#) | [Source Level Debugging w/ UDK Debugger](https://gitpitch.com/tianocore-training/EDK_II_UDK_Debugger_Pres/master#)| [UEFI / EDK II - HII Lab ](https://gitpitch.com/tianocore-training/UEFI_HII_Overview_Pres_Lab/master#)|
+| EDK II Build Lab <br>- Emulation/OVMF   [Linux](https://gitpitch.com/tianocore-training/Platform_Build_Linux_Ovmf_Lab/master#/) or [Windows](https://gitpitch.com/tianocore-training/Platform_Build_Win_Emulator_Lab/master#/) | [UEFI Driver Model  ](https://gitpitch.com/tianocore-training/UEFI_Driver_Pres/master#) |  &nbsp;  | &nbsp; |
+| [UEFI Shell Application](https://gitpitch.com/tianocore-training/UEFI_Shell_App_Pres/master#) | UEFI Driver Wizard Lab [Linux](https://gitpitch.com/tianocore-training/UEFI_Driver_Wizard_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/UEFI_Driver_Wizard_Win_Lab/master#) | Outdated: [Porting EDK II Apollo Lake]( https://gitpitch.com/tianocore-training/EDK_II_Porting_Board_pres/master#/) &nbsp; |&nbsp; |
+|UEFI Shell Lab [Linux](https://gitpitch.com/tianocore-training/UEFI_Shell_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/UEFI_Shell_Win_Lab/master#)   | UEFI Driver Porting Lab  [Linux](https://gitpitch.com/tianocore-training/UEFI_Driver_Porting_Lab/master#) or [Windows](https://gitpitch.com/tianocore-training/UEFI_Driver_Porting_Win_Lab/master#) | &nbsp; |&nbsp; |
+|Platform Build Lab <br>- MAX [Linux]() or [Windows]() <br>- Apollo Lake UP2 [Linux](https://gitpitch.com/tianocore-training/Platform_Build_Lab_UP2_Linux/master#) or [Windows](https://gitpitch.com/tianocore-training/Platform_Build_Lab_UP2_WIN/master#) | | |
 ---
 ### GitPitch Key press controls
 
@@ -75,15 +73,17 @@ GitPitch slideshow presentations offer numerous keyboard controls and shortcuts 
 The following github repositories contain the Lab Material :  
 
 - [Lab_Material_FW]( https://github.com/tianocore-training/Lab_Material_FW)
-  - FW
-     - Documentation
-     - DriverWizard
-     - edk2 (- Same as https://github.com/tianocore/edk2 )
-     - LabSampleCode
-- [PlatformBuildLab_FW](https://github.com/tianocore-training/PlatformBuildLab_FW)
+- **FW**
+  - Documentation
+  - DriverWizard
+  - edk2-ws 
+      - edk2 - Same as https://github.com/tianocore/edk2 
+      - edk2-libc
+  - LabSampleCode
+- [PlatformBuildLab2_FW](https://github.com/tianocore-training/PlatformBuildLab2_FW)
   - FW
     - PlatformBuildLab
-      - Max (- source code for the Minnowboard Max / Turbot V 1.00)
+      - MaxWS (- source code for the Minnowboard Max / Turbot Edk II Master tip)
 
 	  
 - [PlatformBuildLab_UP2_FW](https://github.com/tianocore-training/PlatformBuildLab_UP2_FW)
