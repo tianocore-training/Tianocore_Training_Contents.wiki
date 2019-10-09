@@ -67,6 +67,14 @@ GitPitch slideshow presentations offer numerous keyboard controls and shortcuts 
 - To get a PDF of the presentation, use the lower left white bars ( "&equiv;" ) and select "Print Version(.pdf)"
 - Navigation,  Space - Arrow keys - Page Down ( Arrows at bottom right show Next slide or sub-slides) ( " < &or; > ")
 
+### PDF of presentations
+
+PDFs of all presentations can be downloaded from: https://github.com/tianocore-training/Presentation_FW  
+
+For a zip of all PDFs:  <a href="https://github.com/tianocore-training/Presentation_FW/archive/master.zip">Download link </a>
+
+
+
 
 
 ## Lab Training Material
