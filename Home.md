@@ -32,15 +32,16 @@
 
 # Tianocore_Training_Contents
 
-Links to all PDF slides: [Catalog of All Training](Catalog of Training)
+Links to all PDF slides: [Catalog of All Training](https://github.com/tianocore-training/Tianocore_Training_Contents/wiki/Catalog_of_Training)
 
-Table of Contents and suggested course Schedule for the UEFI / EDK II Base Training
 
----
+
+
 
 ## **Schedule / outline**
 
-The following is a link to each PDF for the corresponding presentation. 
+The following is a link to each PDF for the corresponding presentation. <br>
+Suggested course Schedule for the UEFI / EDK II Base Training
 
 |Title | Description | Module |
 | ----------------- | ------------------------ | -------------- |
@@ -70,14 +71,6 @@ The following is a link to each PDF for the corresponding presentation.
 | EDK II Debugging Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_03_EDK_II_Debugging_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_16_EDK_II_Debugging_Linux_Pres_gp.pdf) | Change the default of DebugLib| E |
 | [Unit Test Framework Lab](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_04_CI_Unit_Test_Framewrok_Validation%20Lab.pdf) | Steps to create a Unit Test | E |
 | [Platform Build MinPlatform Lab](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_05_Platform_Build_MinPlatform_Win_Lab_gp.pdf) | Steps to Build Up Xtreme | E |
-| | **UEFI & EDK II Advanced Modules** | |
-| [UEFI Network](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_01_UEFI_EDK_II_Network%20.pdf) | UEFI w/ EDK II Network Overview| U |
-| [UEFI Platform Security](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_02_UEFI_Platform_FW_Security_pres_gp-2.pdf) | UEFI Platform Security Overview | U |
-| [Capsule Update](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_03_Capsule_Update_Pres_gp.pdf) | UEFI Capsule Update Overview | U |
-| [UEFI HII Overview](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_04_0_UEFI_HII_Overview_Pres_gp.pdf) | UEFI Human Interface Infrastructure (HII)| U |
-| UEFI HII Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_05_Platform_Build_Lab_UP2_Win_gp.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_04_1_UEFI_Driver_HII_Lab_Guide.pdf) | Steps to use VFR with HII| U |
-| [EDK II Debug w/ Intel<sup>®</sup> System Studio](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_07_EDK_II_Debug_with_Intel_System_Studio.pdf) | Using Eclipse IDE for debugging EDK II | U |
-| [Minplatform Porting](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_U4_07_EDK_II_Open_Source_Porting_pres_gp_2.pdf) | EDK II MinPlatform step-by-step guide for Porting Open Board Platforms| U|
 
 <br>
 <br>
@@ -103,8 +96,8 @@ The following github repositories contain the Lab Material :
     - Documentation - Help and report logs
     - DriverWizard - Python Script for UEFI driver template
     - edk2-ws
-        - `setenv.sh` & `setenv.bat`
-        - edk2-libc
+        - `setenv.sh` & `setenv.bat` script files for seting up envrionment
+        
     - LabSampleCode - Solutions for Lab exercises
 <br>
 <br>
