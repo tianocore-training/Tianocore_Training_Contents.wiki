@@ -28,7 +28,7 @@
   ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 -->
-<img border="0" src="https://github.com/tianocore-training/Tianocore_Training_Contents/blob/master/assets/images/tianocoreTrainingLogo-black.jpg" width="100" height="100"/>
+<img border="0" src="https://github.com/tianocore-training/Tianocore_Training_Contents/blob/main/assets/images/tianocoreTrainingLogo-black.jpg" width="100" height="100"/>
 
 # Tianocore_Training_Contents
 
@@ -46,31 +46,31 @@ Suggested course Schedule for the UEFI / EDK II Base Training
 |Title | Description | Module |
 | ----------------- | ------------------------ | -------------- |
 |  | **UEFI Modules** | |
-|[UEFI Overview](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_00_TrainingMaterialContents.pdf) | Boot Flow, FSP, SMM | A |
-|[UEFI Aware OS](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_A_02_UEFI_Aware_OS_Pres_gp.pdf) | Requirements, UEFI Secure Boot |A | 
-|[UEFI Shell  ](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_A_03_UEFI_Shell_App_Pres_gp.pdf)  | UEFI Shell API, Scripts & CLI | A |
+|[UEFI Overview](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_A_01_UEFI_Boot_Flow_Pres.pdf) | Boot Flow, FSP, SMM | A |
+|[UEFI Aware OS](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_A_02_UEFI_Aware_OS_Pres.pdf) | Requirements, UEFI Secure Boot |A | 
+|[UEFI Shell  ](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_A_03_UEFI_Shell_App_Pres.pdf)  | UEFI Shell API, Scripts & CLI | A |
 | | **EDK II Modules** | |
-|[EDK II Overview](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_B_01_EDK_II_Build_Processes_Pres_gp.pdf)  | EDK II Infrastructure & Build Environment |  B|
-|[EDK II Spec Files](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_B_02_EDK_II_Build_Spec_Files_Pres_gp.pdf)  |EDK II INF, DSC, DEC, FDF Specs  |  B|
-|[EDK II Modules](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_B_03_EDK_II_Modules_Libs_Drivers_Pres_gp.pdf)  |  EDK II Module, Libraries, Apps and Drivers| B |
-|[EDK II PCDs](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_B_04_Platform_Config_DB_PCD_Pres_gp.pdf)  |  Platform Config Database, PCDs| B |
-|[Open Source Platforms](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_B_05_OpenSource_Platforms_Pres_gp.pdf)  |EDK II Open Source Platforms  |  B|
+|[EDK II Overview](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_01_EDK_II_Build_Processes_Pres.pdf)  | EDK II Infrastructure & Build Environment |  B|
+|[EDK II Spec Files](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_02_EDK_II_Build_Spec_Files_Pres.pdf)  |EDK II INF, DSC, DEC, FDF Specs  |  B|
+|[EDK II Modules](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_03_EDK_II_Modules_Libs_Drivers_Pres.pdf)  |  EDK II Module, Libraries, Apps and Drivers| B |
+|[EDK II PCDs](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_04_Platform_Config_DB_PCD_Pres.pdf)  |  Platform Config Database, PCDs| B |
+|[Open Source Platforms](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_05_OpenSource_Platforms_Pres.pdf)  |EDK II Open Source Platforms  |  B|
 | | **Labs** | |
-|EDK II Build Lab [Emulator Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_C_01_Platform_Build_Win_Emulator_Lab_gp.pdf)  / [ Ovmf Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_02_Platform_Build_Linux_Ovmf_Lab_gp.pdf) | Steps to build EDK II  | C |
-|UEFI Shell Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_C_02_UEFI_Shell_WIN_Lab_gp.pdf)  / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_03_1_UEFI_Shell_Linux_Lab_gp.pdf) |  Shell Commands and Scripts| C |
-|Writing UEFI Applications [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_C_03_Writing_UEFI_App_WIN_Lab_gp.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_10_Writing_UEFI_App_Linux_Lab_gp.pdf) | Steps to write UEFI Apps w/ EDK II    | C |
+|EDK II Build Lab [Emulator Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_01_Platform_Build_Win_Emulator_Lab.pdf)  / [ Ovmf Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_01_Platform_Build_Linux_Ovmf_Lab.pdf) | Steps to build EDK II  | C |
+|UEFI Shell Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_02_UEFI_Shell_WIN_Lab.pdf)  / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_02_UEFI_Shell_Linux_Lab.pdf)) |  Shell Commands and Scripts| C |
+|Writing UEFI Applications [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_03_Writing_UEFI_App_WIN_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_03_Writing_UEFI_App_Linux_Lab.pdf) | Steps to write UEFI Apps w/ EDK II    | C |
 | | **UEFI & EDK II Modules** | |
-|[UEFI Drivers](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_D_01_UEFI_Driver_Pres_gp.pdf)  |UEFI Driver Binding, Supported, Start, Stop  | D  |
-|[EDK II Debugging](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_D_02_EDK_II_Debugging_Pres_gp.pdf)  | Tips and Tricks for Debugging with EDK II  | D |
-|[Debugging UEFI Boot Flow](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_D_03_EDK_II_Debugging_UEFI_Boot_Flow_gp_pres.pdf)  | EDK II Source locations for Debugging  | D |
-|  [Unit Test Framework](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_D_04_CI_Unit_Test_Framewrok_Validation.pdf)  | CI Unit Test Framework for Developer Validation | D |
-|[EDK II MinPlatform](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_D_05_EDK_II_Open_Source_MinPlatform_pres_gp.pdf)  | EDK II Open Board Minimum Platform Infrastructure  | D  |
+|[UEFI Drivers](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_01_UEFI_Driver_Pres_gp.pdf)  |UEFI Driver Binding, Supported, Start, Stop  | D  |
+|[EDK II Debugging](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_02_EDK_II_Debugging_Pres.pdf)  | Tips and Tricks for Debugging with EDK II  | D |
+|[Debugging UEFI Boot Flow](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_03_EDK_II_Debugging_UEFI_Boot_Flow_pres.pdf)  | EDK II Source locations for Debugging  | D |
+|  [Unit Test Framework](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_04_CI_Unit_Test_Framewrok_Validation.pdf)  | CI Unit Test Framework for Developer Validation | D |
+|[EDK II MinPlatform](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_05_EDK_II_Open_Source_MinPlatform_pres.pdf)  | EDK II Open Board Minimum Platform Infrastructure  | D  |
 | | **Labs** | |
-| UEFI Driver Wizard Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_01_UEFI_Driver_Wizard_WIN_lab_gp.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_12_0_UEFI_Driver_Wizard_lab_Linux_gp.pdf) | Create a UEFI Driver template | E |
-| UEFI Driver Porting Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_02_UEFI_Driver_Port_WIN_Lab_gp.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_12_1_UEFI_Driver_Port_Lab_Linux_gp.pdf) | Port the Supported, Start & Stop | E |
-| EDK II Debugging Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_03_EDK_II_Debugging_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_L_16_EDK_II_Debugging_Linux_Pres_gp.pdf) | Change the default of DebugLib| E |
-| [Unit Test Framework Lab](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_04_CI_Unit_Test_Framewrok_Validation%20Lab.pdf) | Steps to create a Unit Test | E |
-| [Platform Build MinPlatform Lab](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_E_05_Platform_Build_MinPlatform_Win_Lab_gp.pdf) | Steps to Build Up Xtreme | E |
+| UEFI Driver Wizard Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_01_UEFI_Driver_Wizard_WIN_lab_gp.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_01_UEFI_Driver_Wizard_lab_Linux.pdf) | Create a UEFI Driver template | E |
+| UEFI Driver Porting Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_02_UEFI_Driver_Port_WIN_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_02_UEFI_Driver_Port_Lab_Linux.pdf) | Port the Supported, Start & Stop | E |
+| EDK II Debugging Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_03_EDK_II_Debugging_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_03_EDK_II_Debugging_Linux_Lab.pdf) | Change the default of DebugLib| E |
+| [Unit Test Framework Lab](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_04_CI_Unit_Test_Framewrok_Validation%20Lab.pdf) | Steps to create a Unit Test | E |
+| Platform Build MinPlatform Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_05_Platform_Build_MinPlatform_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_05_Platform_Build_MinPlatform_Linux_Lab.pdf) | Steps to Build Up Xtreme | E |
 
 <br>
 <br>
@@ -79,7 +79,7 @@ Suggested course Schedule for the UEFI / EDK II Base Training
 
 PDFs of all presentations can be downloaded from: https://github.com/tianocore-training/Presentation_FW  
 
-For a zip of all PDFs:  <a href="https://github.com/tianocore-training/Presentation_FW/archive/master.zip">Download link </a>
+For a zip of all PDFs:  <a href="https://github.com/tianocore-training/Presentation_FW/archive/main.zip">Download link </a>
 
 The directory when extracted will be as follows:
 - [Presentation_FW](https://github.com/tianocore-training/Presentation_FW)
@@ -111,9 +111,9 @@ The following github repositories contain the Lab Material :
       - UpX_Lab      - Lab Material and Lab Guide
       - TeraTerm	    - Terminal app          - Readme has download info
       - Nasm         - Nasm Assembler        - Readme has download info
-  - Lab guide [Lab_Guide.md](https://github.com/tianocore-training/PlatformBuildLab_MinPlatform_FW/blob/master/FW/MinPlatformBuild/UpX_Lab/Lab_Guide.md)
+  - Lab guide Lab_Guide.md [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/Lab_Guides/_E_05_Platform_Build_MinPlatform_Win_Lab_Guide.md) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/Lab_Guides/_L_E_05_Platform_Build_MinPlatform_Linux_Lab_Guide.md)
 
-When Presentations and Lab Material are downloaded the contents will be similar to the following: [Training Material Content PDF](https://github.com/tianocore-training/Presentation_FW/blob/master/FW/Presentations/_00_TrainingMaterialContents.pdf)
+When Presentations and Lab Material are downloaded the contents will be similar to the following: [Training Material Content PDF](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_00_TrainingMaterialContents.pdf)
 
 ---
 	  
@@ -122,12 +122,12 @@ See full description at : https://github.com/tianocore/tianocore.github.io/wiki/
 
 |Download | Launch Training |	Description|
 | ----------------- | ------------------ |----------------- |
-|[Zip file**](https://github.com/tianocore-training/Lesson-0/archive/master.zip) |[Launch](https://tianocore-training.github.io/Lesson-0/)    |Lesson 0: Defining Specifications' Role in Firmware |
-|[Zip File**](https://github.com/tianocore-training/Lesson-1/archive/master.zip) |[Launch](https://tianocore-training.github.io/Lesson-1/)    |Lesson 1: Course Introduction and Pre-EFI (PEI) and Security (SEC) Phases |
-|[Zip File**](https://github.com/tianocore-training/Lesson-2/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-2/)    |Lesson 2: Driver Execution Environment (DXE) |
-|[Zip File**](https://github.com/tianocore-training/Lesson-3/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-3/)    |Lesson 3: UEFI Drivers |
-|[Zip File**](https://github.com/tianocore-training/Lesson-4/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-4/)    |Lesson 4: Firmware and Data Storage|
-|[Zip File**](https://github.com/tianocore-training/Lesson-5/archive/master.zip) | [Launch](https://tianocore-training.github.io/Lesson-5/)    |Lesson 5: Boot Device Selection (BDS) and Human Interface Infrastructure (HII)|
+|[Zip file**](https://github.com/tianocore-training/Lesson-0/archive/main.zip) |[Launch](https://tianocore-training.github.io/Lesson-0/)    |Lesson 0: Defining Specifications' Role in Firmware |
+|[Zip File**](https://github.com/tianocore-training/Lesson-1/archive/main.zip) |[Launch](https://tianocore-training.github.io/Lesson-1/)    |Lesson 1: Course Introduction and Pre-EFI (PEI) and Security (SEC) Phases |
+|[Zip File**](https://github.com/tianocore-training/Lesson-2/archive/main.zip) | [Launch](https://tianocore-training.github.io/Lesson-2/)    |Lesson 2: Driver Execution Environment (DXE) |
+|[Zip File**](https://github.com/tianocore-training/Lesson-3/archive/main.zip) | [Launch](https://tianocore-training.github.io/Lesson-3/)    |Lesson 3: UEFI Drivers |
+|[Zip File**](https://github.com/tianocore-training/Lesson-4/archive/main.zip) | [Launch](https://tianocore-training.github.io/Lesson-4/)    |Lesson 4: Firmware and Data Storage|
+|[Zip File**](https://github.com/tianocore-training/Lesson-5/archive/main.zip) | [Launch](https://tianocore-training.github.io/Lesson-5/)    |Lesson 5: Boot Device Selection (BDS) and Human Interface Infrastructure (HII)|
 
 ---
 
@@ -137,4 +137,4 @@ See full description at : https://github.com/tianocore/tianocore.github.io/wiki/
 
 
 Back to &nbsp;[ &larrhk; ](https://www.tianocore.org)<br>
-[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="205" height="70"/>](http://www.tianocore.org)
+[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/main/images/tianocore_logo_text_whitebkg.jpg" width="205" height="70"/>](http://www.tianocore.org)
