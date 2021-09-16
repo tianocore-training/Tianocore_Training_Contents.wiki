@@ -137,4 +137,4 @@ See full description at : https://github.com/tianocore/tianocore.github.io/wiki/
 
 
 Back to &nbsp;[ &larrhk; ](https://www.tianocore.org)<br>
-[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/main/images/tianocore_logo_text_whitebkg.jpg" width="205" height="70"/>](http://www.tianocore.org)
+[<img  border="0" src="https://github.com/tianocore/tianocore.github.io/blob/master/images/tianocore_logo_text_whitebkg.jpg" width="205" height="70"/>](http://www.tianocore.org)
