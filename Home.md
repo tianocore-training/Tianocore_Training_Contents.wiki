@@ -1,7 +1,7 @@
 <!--- @file
   Home.md for UEFI / EDK II Training Tianocore Contents wiki
 
-  Copyright (c) 2020-2021, Intel Corporation. All rights reserved.<BR>
+  Copyright (c) 2020-2022, Intel Corporation. All rights reserved.<BR>
 
   Redistribution and use in source (original document form) and 'compiled'
   forms (converted to PDF, epub, HTML and other formats) with or without
@@ -56,9 +56,10 @@ Suggested course Schedule for the UEFI / EDK II Base Training
 |[EDK II PCDs](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_04_Platform_Config_DB_PCD_Pres.pdf)  |  Platform Config Database, PCDs| B |
 |[Open Source Platforms](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_B_05_OpenSource_Platforms_Pres.pdf)  |EDK II Open Source Platforms  |  B|
 | | **Labs** | |
-|EDK II Build Lab [Emulator Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_01_Platform_Build_Win_Emulator_Lab.pdf)  / [ Ovmf Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_01_Platform_Build_Linux_Ovmf_Lab.pdf) | Steps to build EDK II  | C |
-|UEFI Shell Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_02_UEFI_Shell_WIN_Lab.pdf)  / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_02_UEFI_Shell_Linux_Lab.pdf)) |  Shell Commands and Scripts| C |
-|Writing UEFI Applications [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_03_Writing_UEFI_App_WIN_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_03_Writing_UEFI_App_Linux_Lab.pdf) | Steps to write UEFI Apps w/ EDK II    | C |
+|EDK II Setup & download [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_01_Build_Setup_Download_EDK_II_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_01_Build_Setup_Download_EDK_II_Linux_Lab.pdf) | Steps to Download EDK II for Simics| C|
+|EDK II Platform Build Simics QSP, Emulator or OVMF [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_02_Platform_Build_Win_QSP_Emulator_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_02_Platform_Build_Linux_Simics_Lab.pdf) |Steps to Build EDK II | C|
+|UEFI Shell w/ Simics Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_03_UEFI_Shell_Simics_WIN_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_03_UEFI_Shell_Simics_Linux_Lab.pdf) |  Shell Commands and Scripts with Simics QSP| C |
+|Writing UEFI Applications - Simics [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_C_04_Writing_UEFI_App_Simics_WIN_Lab.pdf)  / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_C_04_Writing_UEFI_App_Simics_Linux_Lab.pdf)  | Steps to write UEFI Apps w/ EDK II  validating on Simcis   | C |
 | | **UEFI & EDK II Modules** | |
 |[UEFI Drivers](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_01_UEFI_Driver_Pres_gp.pdf)  |UEFI Driver Binding, Supported, Start, Stop  | D  |
 |[EDK II Debugging](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_02_EDK_II_Debugging_Pres.pdf)  | Tips and Tricks for Debugging with EDK II  | D |
@@ -67,9 +68,9 @@ Suggested course Schedule for the UEFI / EDK II Base Training
 |[EDK II MinPlatform](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_D_05_EDK_II_Open_Source_MinPlatform_pres.pdf)  | EDK II Open Board Minimum Platform Infrastructure  | D  |
 | | **Labs** | |
 | UEFI Driver Wizard Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_01_UEFI_Driver_Wizard_WIN_lab_gp.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_01_UEFI_Driver_Wizard_lab_Linux.pdf) | Create a UEFI Driver template | E |
-| UEFI Driver Porting Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_02_UEFI_Driver_Port_WIN_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_02_UEFI_Driver_Port_Lab_Linux.pdf) | Port the Supported, Start & Stop | E |
-| EDK II Debugging Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_03_EDK_II_Debugging_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_03_EDK_II_Debugging_Linux_Lab.pdf) | Change the default of DebugLib| E |
-| [Unit Test Framework Lab](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_04_CI_Unit_Test_Framewrok_Validation%20Lab.pdf) | Steps to create a Unit Test | E |
+| UEFI Driver Porting Lab Using Simics [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_02_UEFI_Driver_Port_Simics_WIN_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_02_UEFI_Driver_Port_Simics_Linux_Lab.pdf) | Port the UEFI Supported, Start & Stop functions  | E |
+| EDK II Debugging Lab Using Simics [Win]()  / [Linux]() | Change the default of DebugLib & Validate with Simics| E |
+| [Unit Test Framework Lab](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_04_CI_Unit_Test_Framewrok_Validation_Simics_Lab.pdf)  Both Windows & Linux with Simics| Steps to create a Unit Test for a added feature| E |
 | Platform Build MinPlatform Lab [Win](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_E_05_Platform_Build_MinPlatform_Win_Lab.pdf) / [Linux](https://github.com/tianocore-training/Presentation_FW/blob/main/FW/Presentations/_L_E_05_Platform_Build_MinPlatform_Linux_Lab.pdf) | Steps to Build Up Xtreme | E |
 
 <br>
