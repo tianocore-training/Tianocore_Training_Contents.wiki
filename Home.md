@@ -133,7 +133,7 @@ See full description at : https://github.com/tianocore/tianocore.github.io/wiki/
 ---
 
 ## For questions 
-[email laurie0131](mailto:laurie.jarlstrom@intel.com)
+[email laurie0131](mailto:laurie@jarlstrom.com)
 
 
 
